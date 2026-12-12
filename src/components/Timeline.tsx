@@ -6,7 +6,7 @@ interface TimelineItem {
   company?: string;
   institution?: string;
   period: string;
-  description: string[];
+  description: React.ReactNode[];
 }
 
 interface TimelineProps {
