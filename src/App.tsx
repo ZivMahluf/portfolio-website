@@ -10,8 +10,8 @@ import Portfolio from './components/Portfolio';
 import Experience from './components/Experience';
 import Contact from './components/Contact';
 import AdminStats from './components/AdminStats';
-import GamingSection from './components/GamingSection';
-import PhotographySection from './components/PhotographySection';
+// import GamingSection from './components/GamingSection';
+// import PhotographySection from './components/PhotographySection';
 
 // Data
 import { personalInfo } from './data/personalInfo';
@@ -78,8 +78,8 @@ const App: React.FC = () => {
             <button onClick={() => scrollToSection('about')} className="nav-link">About</button>
             <button onClick={() => scrollToSection('portfolio')} className="nav-link">Portfolio</button>
             <button onClick={() => scrollToSection('experience')} className="nav-link">Experience</button>
-            <button onClick={() => scrollToSection('gaming')} className="nav-link">Gaming</button>
-            <button onClick={() => scrollToSection('photography')} className="nav-link">Photography</button>
+            {/* <button onClick={() => scrollToSection('gaming')} className="nav-link">Gaming</button>
+            <button onClick={() => scrollToSection('photography')} className="nav-link">Photography</button> */}
             <button onClick={() => scrollToSection('contact')} className="nav-link">Contact</button>
           </div>
           
@@ -100,8 +100,8 @@ const App: React.FC = () => {
               <button onClick={() => scrollToSection('about')} className="text-left py-2 text-tech-300 hover:text-white">About</button>
               <button onClick={() => scrollToSection('portfolio')} className="text-left py-2 text-tech-300 hover:text-white">Portfolio</button>
               <button onClick={() => scrollToSection('experience')} className="text-left py-2 text-tech-300 hover:text-white">Experience</button>
-              <button onClick={() => scrollToSection('gaming')} className="text-left py-2 text-tech-300 hover:text-white">Gaming</button>
-              <button onClick={() => scrollToSection('photography')} className="text-left py-2 text-tech-300 hover:text-white">Photography</button>
+              {/* <button onClick={() => scrollToSection('gaming')} className="text-left py-2 text-tech-300 hover:text-white">Gaming</button>
+              <button onClick={() => scrollToSection('photography')} className="text-left py-2 text-tech-300 hover:text-white">Photography</button> */}
               <button onClick={() => scrollToSection('contact')} className="text-left py-2 text-tech-300 hover:text-white">Contact</button>
             </div>
           </div>
@@ -126,15 +126,15 @@ const App: React.FC = () => {
         <Experience />
       </section>
 
-      {/* Steam Games Section - Black */}
+      {/* Steam Games Section - Black
       <section id="gaming" className="section-padding bg-black">
         <GamingSection />
-      </section>
+      </section> */}
 
-      {/* Photography Section - White */}
+      {/* Photography Section - White
       <section id="photography" className="section-padding bg-white">
         <PhotographySection />
-      </section>
+      </section> */}
       
       {/* Contact Section - Black */}
       <section id="contact" className="section-padding bg-black">
@@ -150,8 +150,8 @@ const App: React.FC = () => {
             <button onClick={() => scrollToSection('about')} className="text-tech-300 hover:text-white transition-colors">About</button>
             <button onClick={() => scrollToSection('portfolio')} className="text-tech-300 hover:text-white transition-colors">Portfolio</button>
             <button onClick={() => scrollToSection('experience')} className="text-tech-300 hover:text-white transition-colors">Experience</button>
-            <button onClick={() => scrollToSection('gaming')} className="text-tech-300 hover:text-white transition-colors">Gaming</button>
-            <button onClick={() => scrollToSection('photography')} className="text-tech-300 hover:text-white transition-colors">Photography</button>
+            {/* <button onClick={() => scrollToSection('gaming')} className="text-tech-300 hover:text-white transition-colors">Gaming</button>
+            <button onClick={() => scrollToSection('photography')} className="text-tech-300 hover:text-white transition-colors">Photography</button> */}
             <button onClick={() => scrollToSection('contact')} className="text-tech-300 hover:text-white transition-colors">Contact</button>
           </div>
         </div>
