@@ -20,13 +20,17 @@ const About: React.FC = () => {
         
         <div className="md:w-2/3 md:pl-16">
           <p className="text-lg text-gray-700 mb-6">
-            As a passionate and experienced Unity Developer specializing in AR and VR development, 
-            I have a proven track record of building projects from scratch and collaborating with design teams to deliver immersive experiences. 
-            My portfolio includes projects in 2D, 3D, VR, AR, Web and more.
+            I'm a Senior Unity Game Developer with over 7 years of experience building games and interactive applications from concept to production.
+            My work spans 2D and 3D games, mobile, web, AR, and VR, with a strong focus on software architecture, performance, and maintainability.
           </p>
           <p className="text-lg text-gray-700 mb-6">
-            I'm a former lecturer and researcher at the Hebrew University of Jerusalem, where I taught VR game development
-            and researched Redirected Walking techniques.
+            As a founding member of DraftKings' Unity development organization, I've helped grow engineering teams, mentor developers, and establish AI-driven development workflows.
+            I enjoy exploring new technologies and finding better ways to build games.
+          </p>
+          <p className="text-lg text-gray-700 mb-6">
+            My background extends beyond the gaming industry. I'm a former lecturer and researcher at the Hebrew University of Jerusalem,
+            where I taught VR game development and researched Redirected Walking techniques.
+            I've also worked as a technical consultant, helping teams solve complex engineering challenges.
           </p>
           <p className="text-lg text-gray-700 mb-8">
             My diverse background in software development, combined with a strong foundation in Computer Science,
@@ -36,15 +40,22 @@ const About: React.FC = () => {
           <div className="flex flex-wrap gap-3">
             <span className="tech-badge bg-gray-800">Unity</span>
             <span className="tech-badge bg-gray-800">C#</span>
+            <span className="tech-badge bg-gray-800">2D</span>
+            <span className="tech-badge bg-gray-800">3D</span>
+            <span className="tech-badge bg-gray-800">Mobile</span>
+            <span className="tech-badge bg-gray-800">WebGL</span>
+            <span className="tech-badge bg-gray-800">Software Architecture</span>
+            <span className="tech-badge bg-gray-800">Design Patterns</span>
+            <span className="tech-badge bg-gray-800">Performance Optimization</span>
+            <span className="tech-badge bg-gray-800">Agentic AI</span>
+            <span className="tech-badge bg-gray-800">Multi-Agent Workflows</span>
+            <span className="tech-badge bg-gray-800">Claude Code</span>
+            <span className="tech-badge bg-gray-800">OpenAI Codex</span>
+            <span className="tech-badge bg-gray-800">Cursor</span>
+            <span className="tech-badge bg-gray-800">Technical Leadership</span>
+            <span className="tech-badge bg-gray-800">Mentoring</span>
             <span className="tech-badge bg-gray-800">AR</span>
             <span className="tech-badge bg-gray-800">VR</span>
-            <span className="tech-badge bg-gray-800">Oculus SDK</span>
-            <span className="tech-badge bg-gray-800">Mobile Dev</span>
-            <span className="tech-badge bg-gray-800">AR Foundation</span>
-            <span className="tech-badge bg-gray-800">3D Modeling</span>
-            <span className="tech-badge bg-gray-800">VRTK</span>
-            <span className="tech-badge bg-gray-800">XR</span>
-            <span className="tech-badge bg-gray-800">Game Development</span>
           </div>
         </div>
       </div>
