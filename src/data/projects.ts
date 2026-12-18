@@ -18,6 +18,14 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    id: 13,
+    title: 'Doorways',
+    description: 'Built the Unity client for Doorways at DraftKings, from initial development through release.',
+    image: '/assets/work/draftkings-doorways.jpg',
+    categories: ['Games'],
+    links: { website: 'https://casino.draftkings.com/games/98080d55-fd4a-44dc-964e-e920641c0640/doorways/demo' }
+  },
+  {
     id: 1,
     title: 'QuickHit Slots',
     description: 'Developed features such as Battle Pass, Loyalty, New Stores and more.',
